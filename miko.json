@@ -19,7 +19,7 @@
       "tier": "A",
       "idType": "anilist",
       "numbering": "absolute",
-      "baseUrl": "https://reanime.to"
+      "baseUrl": "https://reanime.cz"
     },
     "eu.kanade.tachiyomi.animeextension.it.animeworld": {
       "name": "ANIMEWORLD.tv",
@@ -96,7 +96,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://aniwaves.ru"
+      "baseUrl": "https://aniwaves.tv"
     },
     "eu.kanade.tachiyomi.animeextension.de.aniworld": {
       "name": "AniWorld",
@@ -117,7 +117,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://anikototv.to"
+      "baseUrl": "https://anikototv.bz"
     },
     "eu.kanade.tachiyomi.animeextension.pt.anikyuu": {
       "name": "Anikyuu",
@@ -236,7 +236,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://animeplayer.com.br"
+      "baseUrl": "https://anreyalp.vip"
     },
     "eu.kanade.tachiyomi.animeextension.it.animesaturn": {
       "name": "Anime Saturn",
@@ -628,7 +628,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://meusanimes.vip"
+      "baseUrl": "https://meusanimes.blog"
     },
     "eu.kanade.tachiyomi.animeextension.es.mhdflix": {
       "name": "MhdFlix",
@@ -887,7 +887,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://voir-anime.to"
+      "baseUrl": "https://voiranime.cx"
     },
     "eu.kanade.tachiyomi.animeextension.fr.vostfree": {
       "name": "Vostfree",
@@ -1024,17 +1024,17 @@
     }
   },
   "db": {
-    "version": "2026-11-01",
-    "sha256": "d1aaa4038c0d18fac0f82b72ef5f6c3cc1122fa8540e4fc69ff5c55101cc72ac",
-    "rows": 32332,
+    "version": "2026-11-15",
+    "sha256": "d324f11c31a92c57c3e71e04ffee101077eaa95cce91061ab2a4e7fc38c621ab",
+    "rows": 32321,
     "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/miko-anime-map.db.gz",
-    "anime_episodes": 246186,
-    "anizip_docs": 13847,
-    "anizip_coverage": 0.4314,
+    "anime_episodes": 246339,
+    "anizip_docs": 13850,
+    "anizip_coverage": 0.4315,
     "filler_shows": 174,
     "anizip_drift_summary": {
-      "mismatched": 1054,
-      "coverage": 0.4314,
+      "mismatched": 1050,
+      "coverage": 0.4315,
       "filler_divergent": 26
     }
   },
