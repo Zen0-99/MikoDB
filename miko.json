@@ -68,7 +68,7 @@
       "tier": "B",
       "idType": "anilist",
       "numbering": "absolute",
-      "baseUrl": "https://uhdmovies.vip"
+      "baseUrl": "https://uhdmovies.ceo"
     },
     "eu.kanade.tachiyomi.animeextension.en.onetwothreeanime": {
       "name": "123Anime",
@@ -257,7 +257,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://www.animeunity.so"
+      "baseUrl": "https://animeunity.cx"
     },
     "eu.kanade.tachiyomi.animeextension.all.animexin": {
       "name": "AnimeXin",
@@ -1024,17 +1024,17 @@
     }
   },
   "db": {
-    "version": "2026-11-22",
-    "sha256": "74f6a722fd0412fce9a80b97c989a55a64c58fc33bbefd278f73582d8fc37e5f",
-    "rows": 32314,
+    "version": "2026-11-29",
+    "sha256": "d9e6083a08106f6627c88862856215a690c86a1de242136c05b23bdf1b3e5244",
+    "rows": 32303,
     "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/miko-anime-map.db.gz",
-    "anime_episodes": 246480,
-    "anizip_docs": 13853,
-    "anizip_coverage": 0.4316,
+    "anime_episodes": 245824,
+    "anizip_docs": 13855,
+    "anizip_coverage": 0.4318,
     "filler_shows": 174,
     "anizip_drift_summary": {
-      "mismatched": 1049,
-      "coverage": 0.4316,
+      "mismatched": 1098,
+      "coverage": 0.4318,
       "filler_divergent": 25
     }
   },
