@@ -1039,12 +1039,12 @@
     }
   },
   "mangaDb": {
-    "version": "2026-11-01",
-    "sha256": "63febca710eded83ca84031ed64847ea469708da3f2384cae295e04cf49dfe36",
-    "rows": 566134,
+    "version": "2026-12-01",
+    "sha256": "0ffbb106ff13e87bdd8257b0aa6641594037474999507288b9ebbb632ddf8925",
+    "rows": 569557,
     "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/miko-manga-map.db.gz",
     "sourceDump": {
-      "sha256": "a8465998867fa298d6ecc9ee5bd2ca0d585ca0b003c898f7d92bf29b418b8ad7",
+      "sha256": "e43b6cbbeb0c698c712b14dfad73f0d6aed681e99aeea6be696bf2d5f302c529",
       "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/series.full.sqlite.zst"
     }
   },
