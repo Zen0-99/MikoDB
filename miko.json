@@ -1024,18 +1024,18 @@
     }
   },
   "db": {
-    "version": "2026-11-29",
-    "sha256": "d9e6083a08106f6627c88862856215a690c86a1de242136c05b23bdf1b3e5244",
+    "version": "2026-12-06",
+    "sha256": "168da3f6b26b6f985bf0a877fd313d5329df4ae96bf11bd0d62e71618c7390f4",
     "rows": 32303,
     "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/miko-anime-map.db.gz",
-    "anime_episodes": 245824,
+    "anime_episodes": 245993,
     "anizip_docs": 13855,
     "anizip_coverage": 0.4318,
     "filler_shows": 174,
     "anizip_drift_summary": {
-      "mismatched": 1098,
+      "mismatched": 1095,
       "coverage": 0.4318,
-      "filler_divergent": 25
+      "filler_divergent": 26
     }
   },
   "mangaDb": {
