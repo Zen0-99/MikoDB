@@ -5,7 +5,7 @@
       "tier": "A",
       "idType": "anilist+mal",
       "numbering": "absolute",
-      "baseUrl": "https://ani.pm"
+      "baseUrl": "https://anipm.pk"
     },
     "eu.kanade.tachiyomi.animeextension.en.anikage": {
       "name": "Anikage",
@@ -40,7 +40,7 @@
       "tier": "B",
       "idType": "anilist",
       "numbering": "absolute",
-      "baseUrl": "https://aniweek.com"
+      "baseUrl": "https://a101.aniweek.com"
     },
     "eu.kanade.tachiyomi.animeextension.fr.empirestreaming": {
       "name": "EmpireStreaming",
@@ -82,7 +82,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://av1encodes.com"
+      "baseUrl": "https://animealpha.cc"
     },
     "eu.kanade.tachiyomi.animeextension.en.anilist": {
       "name": "AniList",
@@ -96,7 +96,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://aniwaves.tv"
+      "baseUrl": "https://aniwaves.ru"
     },
     "eu.kanade.tachiyomi.animeextension.de.aniworld": {
       "name": "AniWorld",
@@ -243,7 +243,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://animesaturn.net"
+      "baseUrl": "https://www.animesaturn.net"
     },
     "eu.kanade.tachiyomi.animeextension.de.animetoast": {
       "name": "AnimeToast",
@@ -362,14 +362,14 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://www.chineseanime.in"
+      "baseUrl": "https://chineseanime.in"
     },
     "eu.kanade.tachiyomi.animeextension.es.cinecalidad": {
       "name": "CineCalidad",
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://www.cinecalidad.ec"
+      "baseUrl": "https://www.cinecalidad.am"
     },
     "eu.kanade.tachiyomi.animeextension.es.cineplus123": {
       "name": "Cineplus123",
@@ -425,7 +425,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://egydead.space"
+      "baseUrl": "https://tv11.egydead.live"
     },
     "eu.kanade.tachiyomi.animeextension.fr.franime": {
       "name": "FRAnime",
@@ -502,7 +502,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://www.hentaisaturn.com"
+      "baseUrl": "https://www.hentaisaturn.tv"
     },
     "eu.kanade.tachiyomi.animeextension.es.hentaitk": {
       "name": "HentaiTk",
@@ -635,7 +635,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://ww1.mhdflix.com"
+      "baseUrl": "https://ww2.mhdflix.com"
     },
     "eu.kanade.tachiyomi.animeextension.id.minioppai": {
       "name": "MiniOppai",
@@ -677,7 +677,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://moviesmod.zone"
+      "baseUrl": "https://moviesmod.free"
     },
     "eu.kanade.tachiyomi.animeextension.pt.muitohentai": {
       "name": "Muito Hentai",
@@ -726,7 +726,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://oploverz.site"
+      "baseUrl": "https://aku.oploverz.diy"
     },
     "eu.kanade.tachiyomi.animeextension.en.oppaistream": {
       "name": "Oppai Stream",
@@ -775,7 +775,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://www.pelisplushd.la"
+      "baseUrl": "https://pelisplushd.la"
     },
     "eu.kanade.tachiyomi.animeextension.es.pelisplusto": {
       "name": "PelisPlusTo",
@@ -894,7 +894,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://vostfree.ws"
+      "baseUrl": "https://ipv4.vostfree.ws"
     },
     "eu.kanade.tachiyomi.animeextension.en.wcostream": {
       "name": "WCOStream",
@@ -1024,17 +1024,17 @@
     }
   },
   "db": {
-    "version": "2026-12-06",
-    "sha256": "168da3f6b26b6f985bf0a877fd313d5329df4ae96bf11bd0d62e71618c7390f4",
-    "rows": 32303,
+    "version": "2026-12-13",
+    "sha256": "630b0b2c303e9c05147f3df69723abb85e723170e75e2c5b7c5748c1675c231f",
+    "rows": 32304,
     "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/miko-anime-map.db.gz",
-    "anime_episodes": 245993,
+    "anime_episodes": 246106,
     "anizip_docs": 13855,
-    "anizip_coverage": 0.4318,
+    "anizip_coverage": 0.4317,
     "filler_shows": 174,
     "anizip_drift_summary": {
-      "mismatched": 1095,
-      "coverage": 0.4318,
+      "mismatched": 1094,
+      "coverage": 0.4317,
       "filler_divergent": 26
     }
   },
