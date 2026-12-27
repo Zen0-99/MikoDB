@@ -5,7 +5,7 @@
       "tier": "A",
       "idType": "anilist+mal",
       "numbering": "absolute",
-      "baseUrl": "https://anipm.pk"
+      "baseUrl": "https://ani.pm"
     },
     "eu.kanade.tachiyomi.animeextension.en.anikage": {
       "name": "Anikage",
@@ -425,7 +425,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://tv11.egydead.live"
+      "baseUrl": "https://tv10.egydead.live"
     },
     "eu.kanade.tachiyomi.animeextension.fr.franime": {
       "name": "FRAnime",
@@ -502,7 +502,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://www.hentaisaturn.tv"
+      "baseUrl": "https://hentaisaturn.tv"
     },
     "eu.kanade.tachiyomi.animeextension.es.hentaitk": {
       "name": "HentaiTk",
@@ -565,7 +565,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://kaa.lt"
+      "baseUrl": "https://kaa.al"
     },
     "eu.kanade.tachiyomi.animeextension.de.kinoking": {
       "name": "Kinoking",
@@ -754,7 +754,7 @@
       "tier": "C",
       "idType": "title",
       "numbering": "absolute",
-      "baseUrl": "https://pandrama.com"
+      "baseUrl": "https://pandrama.eu"
     },
     "eu.kanade.tachiyomi.animeextension.es.pelisforte": {
       "name": "PelisForte",
@@ -1024,16 +1024,16 @@
     }
   },
   "db": {
-    "version": "2026-12-20",
-    "sha256": "3df5cbfcaef4e324d96d06849fc8dbfc76ed06fa57c4933f0d6b7834ffc82f83",
+    "version": "2026-12-27",
+    "sha256": "c47d88c4433d5ce327dfab07c79085c4d5300e04faad77d1695e4543fa4ff647",
     "rows": 32304,
     "url": "https://github.com/Zen0-99/MikoDB/releases/download/db-latest/miko-anime-map.db.gz",
-    "anime_episodes": 246173,
+    "anime_episodes": 246255,
     "anizip_docs": 13855,
     "anizip_coverage": 0.4317,
     "filler_shows": 174,
     "anizip_drift_summary": {
-      "mismatched": 1092,
+      "mismatched": 1090,
       "coverage": 0.4317,
       "filler_divergent": 26
     }
